@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EVU3 TODO</string>
+    <string name="title_activity_main">EVU3 TODO</string>
+    <string name="package_name">cl.ciisa.evu3.todo</string>
+    <string name="custom_url_scheme">cl.ciisa.evu3.todo</string>
+</resources>
